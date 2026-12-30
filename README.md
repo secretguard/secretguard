@@ -4,7 +4,7 @@
 ### Application Security Consultant · Penetration Tester · Cybersecurity Instructor
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sarathcybersec-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/sarathcybersec)
-[![Website](https://img.shields.io/badge/Website-sarathg.me-4fffb0?style=flat-square&logo=google-chrome&logoColor=black)](https://sarathg.me)
+[![Website](https://img.shields.io/badge/Website-sarathg.me-4fffb0?style=flat-square&logo=google-chrome&logoColor=black)](https://sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=profile)
 [![Medium](https://img.shields.io/badge/Blog-sarathg.medium.com-black?style=flat-square&logo=medium)](https://sarathg.medium.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=secretguard&label=Profile+Views&color=4fffb0&style=flat-square)](https://github.com/secretguard)
 
@@ -12,16 +12,36 @@
 
 ---
 
+## Free labs and guides
+
+Hands-on, free and open to anyone. No sign-up.
+
+| I want to learn | Start here |
+|---|---|
+| 🧭 Where to begin | [Cybersecurity roadmap for beginners](https://sarathg.me/start.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🔓 API security | [Break an online store's API, then attack the fixed version](https://sarathg.me/shopeasy.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🧪 SAST and DAST | [Pandora: SonarQube, OWASP ZAP and Nessus against a vulnerable shop](https://sarathg.me/pandora.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🛡️ SOC work | [Build a Wazuh SOC lab](https://sarathg.me/wazuh.html?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Splunk guide](https://sarathg.me/soc_splunk.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🔎 Digital forensics | [Solve a data leak from a full evidence pack](https://sarathg.me/forensics-lab/?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🌐 OSINT | [Step-by-step OSINT guide](https://sarathg.me/osint.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🎮 Attack and defence | [Parallax: play the same breach from both sides](https://parallax.sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+
+**[See all the labs →](https://labs.sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=profile)**
+
+Stuck, or not sure what to learn next? **[Book a free 15-minute call](https://meet.sarathg.me/?type=scoping&focus=1&utm_source=github&utm_medium=referral&utm_campaign=profile)**, or see [1:1 mentorship](https://folio.sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=profile).
+
+---
+
 ## About
 
-8+ years across **application security consulting**, **penetration testing**, and **corporate cybersecurity training**. I have delivered sessions across 13 countries for banks, government agencies, healthcare institutions, and enterprise technology teams.
+9+ years across **application security consulting**, **penetration testing**, and **corporate cybersecurity training**. I have delivered corporate training to 20+ organisations across 10+ countries, including banks, government agencies, healthcare institutions, and enterprise technology teams.
 
 | | |
 |---|---|
 | 🔍 **Focus** | AppSec · SAST · DAST · Secure SDLC · Web & API Pentesting |
 | 🎓 **Training** | CEH · CPENT · CHFI · CASE .NET · AI Security |
 | 🤝 **Clients** | Central Bank of Nigeria · Siemens Healthineers · Samsung R&D · Brunei Investment Agency · Canara Bank · Bank of Baroda · Indian Navy |
-| 🌍 **Reach** | 13 countries · 30+ enterprise clients · 1,500+ instruction hours |
+| 🌍 **Reach** | 10+ countries · 20+ organisations · 1,600+ instruction hours |
 
 ---
 
@@ -94,6 +114,6 @@ CEH · CPENT · CHFI · CASE .NET · AI/LLM Security — delivered to banking, g
 
 **Open to consulting engagements · enterprise training contracts · speaking invitations**
 
-[![Book a Discovery Call](https://img.shields.io/badge/Book%20a%20Discovery%20Call-4fffb0?style=for-the-badge&logo=google-calendar&logoColor=black)](https://sarathg.me/booking.html)
+[![Book a Discovery Call](https://img.shields.io/badge/Book%20a%20Discovery%20Call-4fffb0?style=for-the-badge&logo=google-calendar&logoColor=black)](https://meet.sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=profile-consulting)
 
 </div>
