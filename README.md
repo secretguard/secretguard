@@ -16,10 +16,12 @@
 
 Hands-on, free and open to anyone. No sign-up.
 
+🏅 **[Midas](https://sarathg.me/midas.html?utm_source=github&utm_medium=referral&utm_campaign=profile)**, my API security lab, is listed in the **[OWASP Vulnerable Web Applications Directory](https://vwad.owasp.org/app/midas/)**.
+
 | I want to learn | Start here |
 |---|---|
 | 🧭 Where to begin | [Cybersecurity roadmap for beginners](https://sarathg.me/start.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
-| 🔓 API security | [Break an online store's API, then attack the fixed version](https://sarathg.me/shopeasy.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
+| 🔓 API security | [Midas: break an online store's API, then attack the fixed version](https://sarathg.me/midas.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
 | 🧪 SAST and DAST | [Pandora: SonarQube, OWASP ZAP and Nessus against a vulnerable shop](https://sarathg.me/pandora.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
 | 🛡️ SOC work | [Build a Wazuh SOC lab](https://sarathg.me/wazuh.html?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Splunk guide](https://sarathg.me/soc_splunk.html?utm_source=github&utm_medium=referral&utm_campaign=profile) |
 | 🔎 Digital forensics | [Solve a data leak from a full evidence pack](https://sarathg.me/forensics-lab/?utm_source=github&utm_medium=referral&utm_campaign=profile) |
