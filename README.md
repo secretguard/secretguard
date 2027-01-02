@@ -37,14 +37,14 @@ Stuck, or not sure what to learn next? **[Book a free 15-minute call](https://me
 
 ## About
 
-9+ years across **application security consulting**, **penetration testing**, and **corporate cybersecurity training**. I have delivered corporate training to 20+ organisations across 10+ countries, including banks, government agencies, healthcare institutions, and enterprise technology teams.
+10 years across **application security consulting**, **penetration testing**, and **corporate cybersecurity training**. I have delivered corporate training to 20+ organisations across 13 countries, including banks, government agencies, healthcare institutions, and enterprise technology teams.
 
 | | |
 |---|---|
 | 🔍 **Focus** | AppSec · SAST · DAST · Secure SDLC · Web & API Pentesting |
 | 🎓 **Training** | CEH · CPENT · CHFI · CASE .NET · AI Security |
 | 🤝 **Clients** | Central Bank of Nigeria · Siemens Healthineers · Samsung R&D · Brunei Investment Agency · Canara Bank · Bank of Baroda · Indian Navy |
-| 🌍 **Reach** | 10+ countries · 20+ organisations · 1,600+ instruction hours |
+| 🌍 **Reach** | 13 countries · 20+ organisations · 1,600+ instruction hours |
 
 ---
 
